@@ -1,5 +1,4 @@
 import PriceCard from "./PriceCard";
-import { NOTES, PROMO } from "./shared";
 
 /** Прайс-лист Усадьбы Ушмор (popup #price-ushmor). */
 export default function PriceUshmor() {
@@ -9,15 +8,13 @@ export default function PriceUshmor() {
       variant="ushmor"
       title="Усадьба Ушмор"
       rows={[
-        { name: "Аренда усадьбы Ушмор", price: "450 000 ₽" },
-        { name: "Аренда усадьбы на Пре", price: "350 000 ₽" },
-        { name: "Аренда дома Пра", price: "150 000 ₽" },
-        { name: "Аренда зимнего сада", price: "от 300 000 ₽" },
-        { name: "Аренда гостевого дома", price: "150 000 ₽" },
+        { name: "Аренда усадьбы Ушмор (гостевой дом)", price: "150 000 ₽ / сутки" },
+        { name: "Аренда усадьбы Ушмор (Графский дом)", price: "300 000 ₽ / сутки" },
+        { name: "Аренда усадьбы на Пре", price: "150 000 ₽ / сутки" },
         { name: "Фотосессия", price: "от 25 000 ₽" },
+        { name: "Аренда зимнего сада", price: "от 300 000 ₽" },
       ]}
-      promo={PROMO}
-      notes={NOTES}
+      notes={["Если гостей на мероприятии больше, чем предусмотрено основных мест в усадьбе, условия аренды оговариваются отдельно."]}
     />
   );
 }
